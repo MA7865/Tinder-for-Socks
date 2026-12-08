@@ -10,14 +10,15 @@
 
 ## What it is
 
-SockMatch is a fully functional, polished, Tinder-style dating app for lonely single socks. Swipe through 30 heartfelt profiles of socks lost to the dryer, the radiator and the back of the washing machine. Swipe right to like, left to nope, and watch our proprietary algorithm deliver a guaranteed 0% match rate. Every "It's a Match!" turns out to be a glove, a mitten or the wrong sock entirely. The stats bar proudly reports zero matches at all times, and the premium tier, Sock Gold, costs $0.00 per month and changes nothing. It works perfectly and serves no purpose whatsoever.
+SockMatch is a fully functional, polished, Tinder-style dating app for lonely single socks. Swipe through 30 heartfelt profiles of socks lost to the dryer, the radiator and the back of the washing machine. Swipe right to like, left to nope. Behind every swipe is a real weighted compatibility engine that scores foot, color, pattern and age, and each sock has its own pickiness, so a sock only likes you back if you clear its bar. Your analytics track match rate, swipe accuracy and the socks you missed who would have liked you back. The premium tier, Sock Gold, costs $0.00 per month and changes nothing. It works perfectly and serves no purpose whatsoever.
 
 ## Features
 
 - Swipe with mouse, touch, the ✕ / ♥ buttons, or the Left and Right arrow keys
 - 30 sock profiles, each with its own portrait, bio, dealbreakers and deeply concerning location
-- Fake match screen, complete with confetti and disappointment
-- Live stats bar: Matches always 0, match rate always 0.00% (industry-leading)
+- Real compatibility engine: weighted foot, color, pattern and age scoring against your own sock
+- Every sock has its own pickiness, so matches are earned, not given
+- Sock analytics: match rate, like rate, swipe accuracy, average compatibility and missed connections
 - Sock Gold paywall every 10 swipes ($0.00 per month)
 - Restart the deck any time (your stats are too proud to reset)
 
@@ -43,4 +44,4 @@ npx vercel --prod
 
 ## Tech
 
-React + Vite, plain CSS, static JSON data (`src/data/socks.json`, `src/data/copy.json`). No backend, no database, no matches.
+React + Vite, plain CSS, static JSON data (`src/data/socks.json`, `src/data/copy.json`). No backend, no database, no wearable outcomes.
