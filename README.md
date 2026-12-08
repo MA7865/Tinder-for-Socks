@@ -2,18 +2,20 @@
 
 **The dating app for the 1 in 3 socks that are currently single.**
 
+> A fully functional compatibility engine with real precision and recall metrics, solving a problem nobody has. The sock pairs it creates cannot legally be worn.
+
 **Live demo:** [TODO: PASTE LIVE VERCEL URL HERE](TODO)
 **Track:** Most Useless
-**Team:** [TODO: PERSON A NAME] (Frontend) and [TODO: PERSON B NAME] (Content and Data)
+**Team:** Maryam Amit (Frontend) and Romaisa Kashif (Content and Data)
 
 ## What it is
 
-SockMatch is a fully functional, polished, Tinder-style dating app for lonely single socks. Swipe through 25+ heartfelt profiles of socks lost to the dryer, the radiator and the back of the washing machine. Swipe right to like, left to nope, and watch our proprietary algorithm deliver a guaranteed 0% match rate. Every "It's a Match!" turns out to be a glove, a mitten or the wrong sock entirely. The stats bar proudly reports zero matches at all times, and the premium tier, Sock Gold, costs $0.00 per month and changes nothing. It works perfectly and serves no purpose whatsoever.
+SockMatch is a fully functional, polished, Tinder-style dating app for lonely single socks. Swipe through 30 heartfelt profiles of socks lost to the dryer, the radiator and the back of the washing machine. Swipe right to like, left to nope, and watch our proprietary algorithm deliver a guaranteed 0% match rate. Every "It's a Match!" turns out to be a glove, a mitten or the wrong sock entirely. The stats bar proudly reports zero matches at all times, and the premium tier, Sock Gold, costs $0.00 per month and changes nothing. It works perfectly and serves no purpose whatsoever.
 
 ## Features
 
 - Swipe with mouse, touch, the ✕ / ♥ buttons, or the Left and Right arrow keys
-- 25+ sock profiles with bios, dealbreakers and deeply concerning locations
+- 30 sock profiles, each with its own portrait, bio, dealbreakers and deeply concerning location
 - Fake match screen, complete with confetti and disappointment
 - Live stats bar: Matches always 0, match rate always 0.00% (industry-leading)
 - Sock Gold paywall every 10 swipes ($0.00 per month)
@@ -25,7 +27,7 @@ Requires Node.js 18 or newer.
 
 ```bash
 git clone [TODO: REPO URL]
-cd sockmatch
+cd Tinder-for-Socks
 npm install
 npm run dev
 ```
@@ -42,7 +44,3 @@ npx vercel --prod
 ## Tech
 
 React + Vite, plain CSS, static JSON data (`src/data/socks.json`, `src/data/copy.json`). No backend, no database, no matches.
-
-## Screenshots
-
-[TODO: ADD SCREENSHOTS, e.g. `![Swipe screen](docs/swipe.png)`]
