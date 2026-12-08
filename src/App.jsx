@@ -34,7 +34,7 @@ export default function App() {
 
   return (
     <div className="app">
-      <Header app={copy.app} />
+      <Header app={copy.app} userSock={game.userSock} />
 
       <StatsBar
         swipes={game.swipes}
