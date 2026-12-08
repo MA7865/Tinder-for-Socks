@@ -1,6 +1,7 @@
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useMemo, useState } from "react";
 import { AnimatePresence } from "framer-motion";
 import copy from "./data/copy.json";
+import { shuffle } from "./utils/random";
 import { useSwipeGame } from "./hooks/useSwipeGame";
 import Header from "./components/Header";
 import StatsBar from "./components/StatsBar";
@@ -16,6 +17,7 @@ export default function App() {
   const game = useSwipeGame();
   const [booted, setBooted] = useState(false);
   const finishBoot = useCallback(() => setBooted(true), []);
+  const splashLines = useMemo(() => shuffle(copy.loading).slice(0, 3), []);
 
   // keyboard: left arrow = nope, right arrow = like
   useEffect(() => {
@@ -39,7 +41,8 @@ export default function App() {
         likes={game.likes}
         matches={game.matches}
         matchRate={game.matchRate}
-        labels={copy.stats}
+        commentary={game.commentary}
+        labels={{ ...copy.stats, matchRateSuffix: "of your likes" }}
       />
 
       <main className="stage">
@@ -65,8 +68,8 @@ export default function App() {
           <FakeMatchModal
             key="fake-match"
             match={game.fakeMatch}
-            pre={copy.match.pre}
-            buttonLabel={copy.match.button}
+            pre={game.fakeMatch.pre}
+            buttonLabel={game.fakeMatch.button}
             onClose={game.dismissFakeMatch}
           />
         )}
@@ -85,7 +88,7 @@ export default function App() {
 
       <AnimatePresence>
         {!booted && (
-          <Splash key="splash" name={copy.app.name} lines={copy.loading} onDone={finishBoot} />
+          <Splash key="splash" name={copy.app.name} lines={splashLines} onDone={finishBoot} />
         )}
       </AnimatePresence>
     </div>
