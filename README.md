@@ -4,7 +4,7 @@
 
 > A fully functional compatibility engine with real precision and recall metrics, solving a problem nobody has. The sock pairs it creates cannot legally be worn.
 
-**Live demo:** [TODO: PASTE LIVE VERCEL URL HERE](TODO)
+**Live demo:** [https://tinder-for-socks.vercel.app/]
 **Track:** Most Useless
 **Team:** Maryam Amit (Frontend) and Romaisa Kashif (Content and Data)
 
