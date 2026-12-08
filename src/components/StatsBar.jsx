@@ -1,4 +1,3 @@
-import { useEffect, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 
 function Stat({ label, value, sub, highlight }) {
@@ -23,15 +22,7 @@ function Stat({ label, value, sub, highlight }) {
   );
 }
 
-export default function StatsBar({ swipes, likes, matches, matchRate, labels }) {
-  const [tauntIndex, setTauntIndex] = useState(0);
-  const taunts = labels.taunts;
-
-  useEffect(() => {
-    const t = setInterval(() => setTauntIndex((v) => (v + 1) % taunts.length), 6000);
-    return () => clearInterval(t);
-  }, [taunts.length]);
-
+export default function StatsBar({ swipes, likes, matches, matchRate, labels, commentary }) {
   return (
     <section className="stats-wrap">
       <div className="stats">
@@ -44,13 +35,13 @@ export default function StatsBar({ swipes, likes, matches, matchRate, labels }) 
       <div className="taunt">
         <AnimatePresence mode="wait" initial={false}>
           <motion.span
-            key={tauntIndex}
+            key={commentary}
             initial={{ opacity: 0, y: 6 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: -6 }}
             transition={{ duration: 0.25 }}
           >
-            {taunts[tauntIndex]}
+            {commentary}
           </motion.span>
         </AnimatePresence>
       </div>

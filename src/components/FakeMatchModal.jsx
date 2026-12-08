@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
 import Modal from "./Modal";
 
-const COLORS = ["#ff4f8b", "#ffb703", "#06d6a0", "#4f8cff", "#9b5de5", "#ff7a6b"];
+const COLORS = ["#ffb347", "#ff7a3d", "#06d6a0", "#4f8cff", "#9b5de5", "#ffd166"];
 
 function Confetti() {
   const pieces = useMemo(
