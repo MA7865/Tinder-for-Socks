@@ -2,46 +2,76 @@
 
 **The dating app for the 1 in 3 socks that are currently single.**
 
-> A fully functional compatibility engine with real precision and recall metrics, solving a problem nobody has. The sock pairs it creates cannot legally be worn.
+> A fully functional compatibility engine, aimed at a problem nobody has. The sock pairs it creates cannot legally be worn.
 
-**Live demo:** [https://tinder-for-socks.vercel.app/]
 **Track:** Most Useless
-**Team:** Maryam Amit (Frontend) and Romaisa Kashif (Content and Data)
+**Live demo:** https://tinder-for-socks.vercel.app/
+**Source repo:** https://github.com/MA7865/Tinder-for-Socks
+
+## Team
+
+| Name | Role | Email | CMS ID |
+|---|---|---|---|
+| Maryam Amir | Frontend | mamir.bscs25seecs@seecs.edu.pk | 550843 |
+| Romaisa Kashif | Content and Data | rkashif.bscs25seecs@seecs.edu.pk | 552737 |
 
 ## What it is
 
-SockMatch is a fully functional, polished, Tinder-style dating app for lonely single socks. Swipe through 30 heartfelt profiles of socks lost to the dryer, the radiator and the back of the washing machine. Swipe right to like, left to nope. Behind every swipe is a real weighted compatibility engine that scores foot, color, pattern and age, and each sock has its own pickiness, so a sock only likes you back if you clear its bar. Your analytics track match rate, swipe accuracy and the socks you missed who would have liked you back. The premium tier, Sock Gold, costs $0.00 per month and changes nothing. It works perfectly and serves no purpose whatsoever.
+SockMatch is a polished, Tinder-style dating app for lonely single socks. Swipe
+through 30 profiles of socks lost to the dryer, the radiator and the back of the
+washing machine. Swipe right to like, left to nope. Behind every swipe is a real
+weighted compatibility engine that scores foot, color, pattern and age against
+your own sock, and each sock has its own pickiness, so it only likes you back if
+you clear its bar. A mutual like is a real match. It works every time and
+accomplishes nothing.
+
+## Why it's useless (the defense)
+
+- Remove it and nothing of value is lost.
+- The matches are between a fictional sock and fictional socks. No pair is ever formed in the real world.
+- The compatibility engine is real, but its output affects nothing and informs no decision.
+- The premium tier, Sock Gold, costs $0.00 per month and changes nothing.
 
 ## Features
 
 - Swipe with mouse, touch, the ✕ / ♥ buttons, or the Left and Right arrow keys
-- 30 sock profiles, each with its own portrait, bio, dealbreakers and deeply concerning location
-- Real compatibility engine: weighted foot, color, pattern and age scoring against your own sock
-- Every sock has its own pickiness, so matches are earned, not given
-- Sock analytics: match rate, like rate, swipe accuracy, average compatibility and missed connections
-- Sock Gold paywall every 10 swipes ($0.00 per month)
-- Restart the deck any time (your stats are too proud to reset)
+- 30 sock profiles, each with a portrait, bio, dealbreakers and a deeply concerning location
+- Weighted compatibility engine (foot 40%, color 25%, pattern 20%, age 15%)
+- Per-sock pickiness threshold, so matches are earned, not given
+- Live stats bar: swipes, likes, matches and match rate, all calculated from your swipe history
+- Also computed in `matchEngine.js`: like rate, swipe accuracy, average compatibility and missed connections (socks that would have liked you back)
+- "Your sock" profile badge showing the sock you are compared against
+- Sock Gold paywall component ($0.00 per month, changes nothing)
 
 ## How to run
 
-Requires Node.js 18 or newer.
+Requires Node.js 20.19 or newer.
 
 ```bash
-git clone [TODO: REPO URL]
-cd Tinder-for-Socks
+cd submissions/sockmatch
 npm install
 npm run dev
 ```
 
 Then open the URL Vite prints (usually http://localhost:5173).
 
-To build and deploy:
+To build for production:
 
 ```bash
 npm run build
-npx vercel --prod
+```
+
+The standalone repo works the same way:
+
+```bash
+git clone https://github.com/MA7865/Tinder-for-Socks.git
+cd Tinder-for-Socks
+npm install
+npm run dev
 ```
 
 ## Tech
 
-React + Vite, plain CSS, static JSON data (`src/data/socks.json`, `src/data/copy.json`). No backend, no database, no wearable outcomes.
+React + Vite, framer-motion, plain CSS, and static JSON data
+(`src/data/socks.json`, `src/data/copy.json`). No backend, no database, no
+wearable outcomes.
